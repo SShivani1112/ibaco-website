@@ -1,0 +1,105 @@
+
+/* =====================================
+   ANIMATION STATES
+===================================== */
+
+.hero-image img,
+.finale-image img {
+  transform: scale(1.15);
+}
+
+.hero-content > *,
+.finale-content > *,
+.story-copy > *,
+.space-heading > *,
+.atmosphere-heading > * {
+  will-change: transform, opacity;
+}
+
+.hero-eyebrow,
+.hero-title,
+.hero-description,
+.hero-content .outline-button {
+  opacity: 0;
+  transform: translateY(35px);
+}
+
+.hero-bottom {
+  opacity: 0;
+}
+
+.story-image,
+.story-copy {
+  opacity: 0;
+}
+
+.story-image {
+  clip-path: inset(0 0 0 0);
+}
+
+.story-copy {
+  transform: translateY(45px);
+}
+
+.space-heading .section-label,
+.space-heading h2,
+.space-heading > p {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.space-card {
+  opacity: 0;
+  transform: translateY(70px);
+}
+
+.experience-content {
+  opacity: 0;
+  transform: translateY(calc(-50% + 35px));
+}
+
+.atmosphere-heading {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.atmosphere-item {
+  opacity: 0;
+  transform: translateY(65px);
+}
+
+.finale-content > * {
+  opacity: 0;
+  transform: translateY(35px);
+}
+
+.finale-bottom {
+  opacity: 0;
+}
+
+.gallery-progress span {
+  transform-origin: left center;
+}
+
+
+/* Smooth image reveal */
+.image-reveal {
+  clip-path: inset(0 0 100% 0);
+}
+
+.image-reveal img {
+  transform: scale(1.15);
+}
+
+
+/* Reduced-motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

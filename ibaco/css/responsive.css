@@ -1,0 +1,366 @@
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 1024px) {
+
+  :root {
+    --page-padding: 45px;
+  }
+
+  .story-layout {
+    gap: 5%;
+  }
+
+  .story-copy h2,
+  .space-heading h2,
+  .atmosphere-heading h2 {
+    font-size: clamp(46px, 6vw, 65px);
+  }
+
+  .space-card-image {
+    height: 350px;
+  }
+
+  .card-two .space-card-image {
+    height: 410px;
+  }
+
+  .card-three .space-card-image {
+    height: 330px;
+  }
+
+  .atmosphere-large {
+    height: 430px;
+  }
+
+  .atmosphere-small {
+    height: 320px;
+  }
+
+  .atmosphere-wide {
+    height: 350px;
+  }
+}
+
+
+/* =====================================
+   MOBILE NAVIGATION
+===================================== */
+
+@media (max-width: 760px) {
+
+  :root {
+    --page-padding: 23px;
+  }
+
+  .navbar {
+    height: 70px;
+  }
+
+  .brand-logo {
+    width: 65px;
+    height: 53px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+    width: 42px;
+    height: 42px;
+    z-index: 102;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 1px;
+    background: white;
+    transition: transform 0.3s ease;
+  }
+
+  .menu-toggle.active span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  .menu-toggle.active span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100svh;
+    background: var(--dark);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.35s ease, visibility 0.35s ease;
+  }
+
+  .nav-links.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .nav-links a {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    color: var(--white);
+  }
+
+
+  /* HERO */
+
+  .hero {
+    min-height: 650px;
+  }
+
+  .hero-title {
+    font-size: clamp(48px, 12vw, 75px);
+    letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    max-width: 280px;
+    margin: 23px auto 0;
+    line-height: 1.7;
+    font-size: 12px;
+  }
+
+  .hero-bottom {
+    bottom: 22px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .hero-bottom span:first-child {
+    display: none;
+  }
+
+  .hero-bottom {
+    justify-content: center;
+  }
+
+
+  /* STORY */
+
+  .section-space {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .section-label {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+
+  .story-layout {
+    margin-top: 45px;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .story-image {
+    height: 380px;
+    min-height: 0;
+  }
+
+  .story-copy {
+    padding: 0;
+  }
+
+  .story-copy h2,
+  .space-heading h2,
+  .atmosphere-heading h2 {
+    font-size: clamp(43px, 10vw, 60px);
+    letter-spacing: -1px;
+  }
+
+  .body-copy {
+    font-size: 13px;
+  }
+
+
+  /* SPACE */
+
+  .space-section {
+    padding: 80px var(--page-padding);
+  }
+
+  .space-heading h2 {
+    margin-top: 38px;
+  }
+
+  .space-gallery {
+    margin-top: 45px;
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .card-two,
+  .card-three {
+    margin-top: 0;
+  }
+
+  .space-card-image,
+  .card-two .space-card-image,
+  .card-three .space-card-image {
+    height: 390px;
+  }
+
+  .card-caption h3 {
+    font-size: 22px;
+  }
+
+  .gallery-progress {
+    margin-top: 45px;
+  }
+
+
+  /* EXPERIENCE */
+
+  .experience-section {
+    min-height: 650px;
+  }
+
+  .experience-content {
+    left: var(--page-padding);
+    right: var(--page-padding);
+  }
+
+  .experience-content h2 {
+    font-size: clamp(43px, 10vw, 62px);
+  }
+
+  .experience-content > p:last-child {
+    line-height: 1.7;
+  }
+
+
+  /* ATMOSPHERE */
+
+  .atmosphere-heading {
+    margin-top: 45px;
+    margin-bottom: 40px;
+  }
+
+  .atmosphere-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .atmosphere-large {
+    height: 380px;
+  }
+
+  .atmosphere-small {
+    height: 350px;
+    width: 85%;
+    margin: 0 0 0 auto;
+  }
+
+  .atmosphere-wide {
+    height: 300px;
+    width: 100%;
+    margin-top: 0;
+  }
+
+
+  /* FINALE */
+
+  .finale {
+    min-height: 650px;
+  }
+
+  .finale-content h2 {
+    font-size: clamp(43px, 10vw, 65px);
+    letter-spacing: -1px;
+  }
+
+  .finale-bottom {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .footer {
+    padding-top: 55px;
+  }
+
+  .footer-links {
+    gap: 20px;
+  }
+}
+
+
+/* =====================================
+   SMALL PHONES
+===================================== */
+
+@media (max-width: 380px) {
+
+  .hero-title {
+    font-size: 46px;
+  }
+
+  .story-image {
+    height: 310px;
+  }
+
+  .space-card-image,
+  .card-two .space-card-image,
+  .card-three .space-card-image {
+    height: 310px;
+  }
+
+  .atmosphere-large,
+  .atmosphere-small {
+    height: 290px;
+  }
+
+  .atmosphere-wide {
+    height: 240px;
+  }
+
+  .finale-content h2 {
+    font-size: 42px;
+  }
+
+}
+
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-content > *,
+  .story-image,
+  .story-copy,
+  .space-heading > *,
+  .space-card,
+  .experience-content,
+  .atmosphere-heading,
+  .atmosphere-item,
+  .finale-content > *,
+  .hero-bottom,
+  .finale-bottom {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+}
